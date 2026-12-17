@@ -9,4 +9,4 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](whisker-rows/privacy)
 - [Gizlilik Politikası](whisker-rows/gizlilik)
 
-Contact: baibaianai@gmail.com
+Contact: baibaianaistudio@gmail.com

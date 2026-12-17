@@ -30,13 +30,13 @@ Satın almalar (Reklamları kaldır, ipucu paketleri) Google Play üzerinden yap
 AEA, Birleşik Krallık veya İsviçre'deyseniz oyun, kişiselleştirilmiş reklam göstermeden ve GameAnalytics'i başlatmadan önce Google'ın onay formuyla izninizi ister. Türkiye dahil diğer tüm ülkelerde oyun, ilk açılışta oyun istatistiklerini (GameAnalytics) ve kişiselleştirilmiş reklamları kabul edip etmediğinizi bir kez sorar. Reddederseniz istatistik gönderilmez, reklamlar kişiselleştirilmez ve oyun aynı şekilde çalışır. Seçiminizi istediğiniz zaman oyundaki Ayarlar > Gizlilik tercihleri bölümünden değiştirebilirsiniz.
 
 ## KVKK aydınlatması, yurt dışına aktarım ve haklarınız
-Bu bölüm, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metnidir. Veri sorumlusu Muhammed Can Doğru'dur. Yukarıda sayılan veriler, oyun ve reklam hizmetinin sunulması, ölçülmesi ve geliştirilmesi amacıyla, otomatik yollarla toplanır. Hukuki sebepler: oyun istatistikleri ve kişiselleştirilmiş reklamlar için açık rızanız (KVKK m. 5/1); kişiselleştirilmemiş reklamların gösterilmesi, ölçülmesi ve dolandırıcılığın önlenmesi için veri sorumlusunun meşru menfaati (KVKK m. 5/2-f). Rızanızı istediğiniz zaman oyundaki Ayarlar > Gizlilik tercihleri bölümünden geri alabilirsiniz. AdMob ve GameAnalytics bu verileri Türkiye dışındaki sunucularda, Avrupa Birliği ve Amerika Birleşik Devletleri dahil, işleyebilir. KVKK'nın 11. maddesindeki haklarınızı (verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme dahil) baibaianai@gmail.com adresine yazarak kullanabilirsiniz.
+Bu bölüm, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metnidir. Veri sorumlusu Muhammed Can Doğru'dur. Yukarıda sayılan veriler, oyun ve reklam hizmetinin sunulması, ölçülmesi ve geliştirilmesi amacıyla, otomatik yollarla toplanır. Hukuki sebepler: oyun istatistikleri ve kişiselleştirilmiş reklamlar için açık rızanız (KVKK m. 5/1); kişiselleştirilmemiş reklamların gösterilmesi, ölçülmesi ve dolandırıcılığın önlenmesi için veri sorumlusunun meşru menfaati (KVKK m. 5/2-f). Rızanızı istediğiniz zaman oyundaki Ayarlar > Gizlilik tercihleri bölümünden geri alabilirsiniz. AdMob ve GameAnalytics bu verileri Türkiye dışındaki sunucularda, Avrupa Birliği ve Amerika Birleşik Devletleri dahil, işleyebilir. KVKK'nın 11. maddesindeki haklarınızı (verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme dahil) baibaianaistudio@gmail.com adresine yazarak kullanabilirsiniz.
 
 ## Seçenekleriniz
 - Reklam kimliğinizi telefonunuzun Ayarlar > Google > Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz.
 - Günlük hatırlatma bildirimlerini oyunun Ayarlar bölümünden veya Android ayarlarından kapatabilirsiniz. Bildirimler cihazınızda planlanır, bunun için veri gönderilmez.
 - Oyunu kaldırmak cihazınızdaki tüm oyun verilerini siler.
-- Yukarıdaki hizmetlerdeki verilere erişim veya silme talebi için baibaianai@gmail.com adresinden bize ya da doğrudan ilgili hizmete yazabilirsiniz.
+- Yukarıdaki hizmetlerdeki verilere erişim veya silme talebi için baibaianaistudio@gmail.com adresinden bize ya da doğrudan ilgili hizmete yazabilirsiniz.
 
 ## Çocuklar
 Oyun 13 yaş ve üzeri oyuncular içindir. 13 yaş altındaki çocuklara yönelik değildir ve onlardan bilerek veri toplamayız. 13 yaş altı bir çocuğun oyunu kullandığını düşünüyorsanız bize yazın, verilerin silinmesine yardımcı olalım.
@@ -48,4 +48,4 @@ Yukarıdaki hizmetlerin gönderdiği veriler aktarım sırasında şifrelenir (H
 Politika değişirse bu sayfayı ve yürürlük tarihini güncelleriz.
 
 ## İletişim
-Muhammed Can Doğru — baibaianai@gmail.com
+Muhammed Can Doğru — baibaianaistudio@gmail.com
