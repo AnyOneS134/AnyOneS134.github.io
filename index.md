@@ -9,4 +9,9 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](whisker-rows/privacy)
 - [Gizlilik Politikası](whisker-rows/gizlilik)
 
+## Zemheri
+
+- [Privacy Policy](zemheri/privacy)
+- [Gizlilik Politikası](zemheri/gizlilik)
+
 Contact: baibaianaistudio@gmail.com
