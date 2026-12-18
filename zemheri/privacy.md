@@ -29,10 +29,10 @@ Purchases (Remove Ads, Flame Pack, Village Bundle) are optional and made through
 ## Consent
 If you are in the EEA, the UK or Switzerland, the game asks for your choice through Google's consent form before ads are requested and before GameAnalytics is started. If you refuse, GameAnalytics is not started and ads are not personalized. You can change your choice at any time in the game under Settings > Privacy options.
 
-In other countries, including Türkiye, no consent form is shown: ads, which may be personalized, and game statistics are active when you open the game. You can limit this by deleting the advertising ID on your phone (see "Your choices").
+Everywhere else, including Türkiye, the game asks you on first launch whether you accept game statistics (GameAnalytics) and personalized ads. If you refuse, or until you answer, no statistics are sent, ads are not personalized, and the game works the same. You can change your choice at any time in the same place, under Settings > Privacy options.
 
 ## International transfers and your rights
-AdMob and GameAnalytics may process data on servers outside your country, including in the European Union and the United States. You can ask us about your data, or ask for it to be corrected or deleted, at baibaianaistudio@gmail.com. If you are in the EEA or the UK, you have the rights given by the GDPR. If you are in Türkiye, the data controller under the Personal Data Protection Law No. 6698 (KVKK) is Muhammed Can Doğru, and you can use your rights under Article 11 of KVKK by writing to the same address. Legal basis: your consent where the consent form is shown; otherwise our legitimate interest in showing and measuring ads, preventing fraud and improving the game.
+AdMob and GameAnalytics may process data on servers outside your country, including in the European Union and the United States. You can ask us about your data, or ask for it to be corrected or deleted, at baibaianaistudio@gmail.com. If you are in the EEA or the UK, you have the rights given by the GDPR. If you are in Türkiye, this policy is also the notice required by the Personal Data Protection Law No. 6698 (KVKK), the data controller is Muhammed Can Doğru, and you can use your rights under Article 11 of KVKK by writing to the same address. Legal basis: your explicit consent for game statistics and personalized ads, and our legitimate interest for showing and measuring non-personalized ads and preventing fraud.
 
 ## Your choices
 - Reset or delete your advertising ID in your phone's Settings > Google > Ads.
