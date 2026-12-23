@@ -19,4 +19,9 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](wraptopia/privacy)
 - [Gizlilik Politikası](wraptopia/gizlilik)
 
+## Blade's Path
+
+- [Privacy Policy](blades-path/privacy)
+- [Gizlilik Politikası](blades-path/gizlilik)
+
 Contact: baibaianaistudio@gmail.com
