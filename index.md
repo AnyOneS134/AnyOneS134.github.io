@@ -24,4 +24,14 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](blades-path/privacy)
 - [Gizlilik Politikası](blades-path/gizlilik)
 
+## Dipsiz Kuyu
+
+- [Privacy Policy](dipsiz-kuyu/privacy)
+- [Gizlilik Politikası](dipsiz-kuyu/gizlilik)
+
+## Evriluna
+
+- [Privacy Policy](evriluna/privacy)
+- [Gizlilik Politikası](evriluna/gizlilik)
+
 Contact: baibaianaistudio@gmail.com
