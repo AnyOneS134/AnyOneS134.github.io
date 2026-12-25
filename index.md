@@ -19,10 +19,10 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](wraptopia/privacy)
 - [Gizlilik Politikası](wraptopia/gizlilik)
 
-## Blade's Path
+## Arrow of Asgard
 
-- [Privacy Policy](blades-path/privacy)
-- [Gizlilik Politikası](blades-path/gizlilik)
+- [Privacy Policy](arrow-of-asgard/privacy)
+- [Gizlilik Politikası](arrow-of-asgard/gizlilik)
 
 ## Dipsiz Kuyu
 
