@@ -34,4 +34,9 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](evriluna/privacy)
 - [Gizlilik Politikası](evriluna/gizlilik)
 
+## RuneHorde: Chaos Survivors
+
+- [Privacy Policy](runehorde/privacy)
+- [Gizlilik Politikası](runehorde/gizlilik)
+
 Contact: baibaianaistudio@gmail.com
