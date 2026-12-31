@@ -39,4 +39,9 @@ title: Muhammed Can Doğru — Games
 - [Privacy Policy](runehorde/privacy)
 - [Gizlilik Politikası](runehorde/gizlilik)
 
+## Oda 306
+
+- [Privacy Policy](oda-306/privacy)
+- [Gizlilik Politikası](oda-306/gizlilik)
+
 Contact: baibaianaistudio@gmail.com
